@@ -38,3 +38,8 @@ cops       text eol=lf
 *.ico   binary
 *.woff2 binary
 *.pdf   binary
+
+# Job-Portal fork: Windows scripts need CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+windows/*.ps1 text eol=crlf
